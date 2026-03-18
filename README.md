@@ -1,16 +1,77 @@
-# React + Vite
+# Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About Project
 
-Currently, two official plugins are available:
+This is a simple Notes App built using React JS.
+In this app, users can add notes, delete them, and the notes are saved in localStorage so they do not disappear after refreshing the page.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Add new note
+* Delete note
+* Prevent empty note
+* Notes are saved in localStorage
 
-## Expanding the ESLint configuration
+### Bonus
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Edit note
+* Timestamp added
+
+---
+
+## Tech Used
+
+* React JS
+* useState, useEffect
+* Vite
+* CSS
+
+---
+
+## How to Run
+
+1. Clone the project
+
+```bash
+git clone <your-repo-link>
+```
+
+2. Go to project folder
+
+```bash
+cd notes-app
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Start project
+
+```bash
+npm run dev
+```
+
+---
+
+## Folder Structure
+
+src/
+
+* components/
+
+  * NoteInput.jsx
+  * NoteList.jsx
+  * NoteItem.jsx
+* App.jsx
+* App.css
+
+---
+
+## Author
+
+Priti Gupta
